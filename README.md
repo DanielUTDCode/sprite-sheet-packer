@@ -1,7 +1,7 @@
 # Sprite Sheet Packer
 
 ## Demo
-
+Demo Video: https://youtu.be/ghVExRAR7Qk
 
 ## GitHub Repository
 https://github.com/DanielUTDCode/sprite-sheet-packer
