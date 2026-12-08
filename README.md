@@ -21,7 +21,7 @@ python3 -m pip install -r requirements.txt
 python3 src/project.py
 ```
 
-On Windows, use `python` if that is your Python command. Python needs Tkinter support. All choices are made in the program window.
+Use `python` or `python3` if that is your Python command. Python needs Tkinter support. All choices are made in the program window.
 
 ## Files
 - `src/project.py`: the program.
